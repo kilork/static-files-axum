@@ -6,9 +6,9 @@ publish = false
 
 [dependencies]
 axum = "0.8"
-static-files = "0.3.3"
+static-files = "0.3.4"
 static-files-axum = { path = "../.." }
 tokio = { version = "1", features = ["macros", "net", "rt-multi-thread"] }
 
 [build-dependencies]
-static-files = "0.3.3"
+static-files = "0.3.4"

@@ -1,11 +1,11 @@
 # static-files-axum
 
-[Axum](https://docs.rs/axum/0.8/axum/) [`Service`](https://docs.rs/tower-service/latest/tower_service/trait.Service.html) integration for embedding and serving [`static-files`](https://docs.rs/static-files/0.3.3/static_files/) resources.
+[Axum](https://crates.io/crates/axum) [`Service`](https://docs.rs/tower-service/latest/tower_service/trait.Service.html) integration for embedding and serving [`static-files`](https://crates.io/crates/static-files) resources.
 
 ## Features
 
 - Embeds static assets at compile time via `static-files` and `build.rs`.
-- Serves resources directly as an [Axum](https://docs.rs/axum/0.8/axum/) fallback service.
+- Serves resources directly as an [Axum](https://crates.io/crates/axum) fallback service.
 - ETag generation with `If-None-Match` (`304`) and `If-Match` (`412`) support.
 - `GET`/`HEAD` handling, `index.html` resolution, path normalization, and SPA fallback.
 - `static-files` compatibility features for the 0.2 and 0.3 API lines.
@@ -15,11 +15,11 @@
 ```toml
 [dependencies]
 axum = "0.8"
-static-files = "0.3.3"
+static-files = "0.3.4"
 static-files-axum = "0.8"
 
 [build-dependencies]
-static-files = "0.3.3"
+static-files = "0.3.4"
 ```
 
 For the legacy `static-files` 0.2 API:
@@ -88,7 +88,7 @@ curl -i -X POST http://127.0.0.1:8080/       # 405 Method Not Allowed
 
 ## Version compatibility
 
-- Crate version tracks the [`axum`](https://docs.rs/axum/0.8/axum/) line (`0.8.x` for [`axum`](https://docs.rs/axum/0.8/axum/) `0.8.x`).
+- Crate version tracks the [`axum`](https://crates.io/crates/axum) line (`0.8.x` for [`axum`](https://crates.io/crates/axum) `0.8.x`).
 - Default feature: `static-files-03`. Optional legacy feature: `static-files-02`.
 - Adding a new incompatible `static-files` line is an additive feature; changing the default or removing a supported line is a breaking crate version change.
 
