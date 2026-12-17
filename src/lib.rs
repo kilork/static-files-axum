@@ -1,6 +1,6 @@
-//! Axum service for `static-files` embedded resources.
+//! [`axum`] service for [`static-files`](https://docs.rs/static-files/0.3.3/static_files/) embedded resources.
 //!
-//! Register the service as a fallback or nested service:
+//! Register the service as an [`axum::Router`] fallback or nested service:
 //!
 //! ```rust, ignore
 //! use axum::Router;
@@ -15,7 +15,7 @@
 //!
 //! Incompatible `static-files` releases are supported through additive Cargo
 //! features (`static-files-02`, `static-files-03`, ...). The crate version
-//! tracks the supported `axum` major/minor line.
+//! tracks the supported [`axum`] major/minor line.
 
 mod compat;
 
@@ -39,7 +39,7 @@ pub use compat::{
     INDEX_HTML, METHOD_NOT_ALLOWED_BODY, NOT_FOUND_BODY,
 };
 
-/// Axum service serving embedded static resources.
+/// [`axum`] service serving embedded static resources.
 pub struct ResourceFiles<C = DefaultResourceFiles> {
     path: String,
     files: Arc<C>,
