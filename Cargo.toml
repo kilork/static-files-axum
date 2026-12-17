@@ -6,7 +6,7 @@ edition = "2021"
 rust-version = "1.80"
 description = "Axum service for static-files embedded resources."
 license = "Unlicense OR MIT"
-repository = "https://github.com/kilork/static-files-axum"
+repository = "https://github.com/static-files-rs/static-files-axum"
 keywords = ["axum", "http", "web", "static"]
 categories = ["web-programming::http-server"]
 

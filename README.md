@@ -60,7 +60,7 @@ async fn main() -> Result<(), Box<dyn std::error::Error>> {
 
 ## Runnable example
 
-The repository includes a complete example in [`examples/demo`](https://github.com/kilork/static-files-axum/tree/main/examples/demo):
+The repository includes a complete example in [`examples/demo`](https://github.com/static-files-rs/static-files-axum/tree/main/examples/demo):
 
 ```bash
 cd examples/demo
