@@ -15,11 +15,11 @@ Axum `Service` integration for embedding and serving [`static-files`](https://cr
 ```toml
 [dependencies]
 axum = "0.8"
-static-files = "0.3.1"
+static-files = "0.3.2"
 static-files-axum = "0.8"
 
 [build-dependencies]
-static-files = "0.3.1"
+static-files = "0.3.2"
 ```
 
 For the legacy `static-files` 0.2 API:
