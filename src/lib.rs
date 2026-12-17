@@ -1,4 +1,4 @@
-//! [`axum`] service for [`static-files`](https://docs.rs/static-files/0.3.4/static_files/) embedded resources.
+//! [`axum`] service for [`static-files`](https://docs.rs/static-files/0.3.5/static_files/) embedded resources.
 //!
 //! Register the service as an [`axum::Router`] fallback or nested service:
 //!

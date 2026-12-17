@@ -1,6 +1,6 @@
 [package]
 name = "static-files-axum"
-version = "0.8.3"
+version = "0.8.4"
 authors = ["Alexander Korolev <alexander.korolev.germany@gmail.com>"]
 edition = "2021"
 rust-version = "1.80"
@@ -21,7 +21,7 @@ bytes = "1"
 http = "1"
 tower-service = "0.3"
 static-files-02 = { package = "static-files", version = "~0.2.5", default-features = false, optional = true }
-static-files-03 = { package = "static-files", version = "~0.3.4", default-features = false, optional = true }
+static-files-03 = { package = "static-files", version = "~0.3.5", default-features = false, optional = true }
 
 [dev-dependencies]
 tokio = { version = "1", features = ["macros", "rt"] }
